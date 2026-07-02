@@ -1,0 +1,66 @@
+/* تنظیمات پایه و پس‌زمینه عمیق */
+body {
+    background: radial-gradient(circle at center, #1a1a00 0%, #000000 100%);
+    color: #ffffff;
+    font-family: 'Amiri', serif; /* فونت مذهبی فاخر */
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* کادر شیشه‌ای و فوق‌لوکس */
+.luxury-frame {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px 20px;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(25px);
+    border: 1px solid rgba(255, 215, 0, 0.4);
+    border-radius: 50px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8), inset 0 0 20px rgba(255, 215, 0, 0.1);
+    text-align: center;
+}
+
+/* استایل عناوین طلایی */
+.basmala, .title-glow, .main-title, .timer-value {
+    color: #FFD700;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+}
+
+.main-title { font-size: 2.5rem; margin: 15px 0; }
+.subtitle { opacity: 0.8; margin-top: -10px; }
+
+/* دکمه‌های شیشه‌ای فاخر */
+.lux-btn {
+    display: block;
+    width: 90%;
+    margin: 15px auto;
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    color: #FFD700;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: all 0.5s ease;
+}
+
+.lux-btn:hover {
+    background: #FFD700;
+    color: #000000;
+    box-shadow: 0 0 30px #FFD700;
+    transform: scale(1.02);
+}
+
+/* کارت‌های اطلاعیه و تایمر */
+.timer-card, .news-card {
+    border: 1px dashed rgba(255, 215, 0, 0.3);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.02);
+}
+
